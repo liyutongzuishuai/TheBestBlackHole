@@ -1,0 +1,2 @@
+# TheBestBlackHole
+每一个地球人都应该安装niri并配置这个软件
